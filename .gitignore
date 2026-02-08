@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+venv/
+.venv/
+*.egg-info/
+
+# Weights & Biases
+wandb/
+
+# IDE & OS
+.idea/
+.vscode/
+.DS_Store
+*.log
